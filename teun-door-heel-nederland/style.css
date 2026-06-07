@@ -1,0 +1,63 @@
+body {
+margin: 0;
+overflow: hidden;
+font-family: Arial;
+}
+
+#intro {
+position: fixed;
+width: 100%;
+height: 100%;
+background: black;
+color: white;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 40px;
+z-index: 999;
+}
+
+#map-container {
+position: relative;
+width: 100vw;
+height: 100vh;
+}
+
+#map {
+width: 100%;
+height: 100%;
+}
+
+#train {
+position: absolute;
+width: 35px;
+left: 50%;
+top: 55%;
+transition: all linear;
+}
+
+#popup {
+position: absolute;
+width: 100%;
+height: 100%;
+background: rgba(0,0,0,0.5);
+top: 0;
+left: 0;
+}
+
+#popup-box {
+background: white;
+width: 60%;
+margin: 8% auto;
+padding: 20px;
+border-radius: 10px;
+}
+
+.hidden {
+display: none;
+}
+
+#imgs img {
+width: 30%;
+margin: 5px;
+}
